@@ -15,8 +15,8 @@ The system able to locate and read the data from Trivia table from [Wikipedia](h
 Youtube
 
 **JAR FILE : -**
-1) [https://jsoup.org/download](Jsoup)
-2) [https://poi.apache.org/download.html](Apache POI)
+1) [Jsoup](https://jsoup.org/download)
+2) [Apache POI](https://poi.apache.org/download.html)
 
 **REFERENCE : -**
 1)
