@@ -19,6 +19,8 @@ Youtube
 2) [Apache POI](https://poi.apache.org/download.html)
 
 **REFERENCE : -**
-1)
-2)
-3)
+Apache POI – Reading and Writing Excel file in Java – Mkyong.com. (2018). Retrieved from https://www.mkyong.com/java/apache-poi-reading-and-writing-excel-file-in-java/
+
+Web Page Scraping with Jsoup. (2018). Retrieved from https://www.htmlgoodies.com/html5/other/web-page-scraping-with-jsoup.html
+
+Web Scraping with Java(Extract Website Data): The EASY Way. (2018). Retrieved from https://www.youtube.com/watch?v=0s8O7jfy3c0
