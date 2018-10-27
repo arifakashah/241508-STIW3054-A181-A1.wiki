@@ -18,14 +18,19 @@ Develop the system using MAVEN and IntelliJ IDEA. The system will read data from
 
 **UML DIAGRAM : -**
 
+![](https://i.imgur.com/CKUdAxF.png)
+
 **VIDEO PRESENTATION : -**
-YOUTUBE
+
+[Youtube - Presentation](https://youtu.be/hf8YJqMYbJw)
 
 **JAR FILE : -**
 1. [Apache POI](https://poi.apache.org/download.html)
 2. [iText7](https://itextpdf.com/itext7/Core)
 
 **REFERENCE : -**
+
+How to define the width of a cell? | iText Developers. (2018). Retrieved from https://developers.itextpdf.com/question/how-define-width-cell
 
 How to Read Excel files in Java using Apache POI. (2018). Retrieved from https://www.callicoder.com/java-read-excel-file-apache-poi/
 
